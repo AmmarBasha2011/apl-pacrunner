@@ -3,7 +3,7 @@
  "package": "pacrunner",
  "version": "1.0.0",
  "title": "مكتبة pacrunner للغة APL",
- "description": "مكتبة pacrunner للغة APL. كلمات عربية للغة APL تلف حزمة pacrunner.",
+ "description": "توليد برامج حسابات فيزياء الجسيمات بأسماء عربية: الشيفرة والتجميع والتحقق.",
  "entry": "pacrunner_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
